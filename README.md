@@ -2,7 +2,7 @@
 
 <p align="center">
 <a href="https://vinberg88.github.io">
-<img width="1500" height="500" alt="1500x500" src="https://github.com/user-attachments/assets/57a6cdd6-5ec3-481e-8b0b-f9dd4cfc8dca" />
+<img width="300" height="500" alt="1500x500" src="https://github.com/user-attachments/assets/57a6cdd6-5ec3-481e-8b0b-f9dd4cfc8dca" />
 </p>
 
 ...
@@ -27,7 +27,7 @@ Budgie across distros like Ubuntu, Debian, openSUSE, and Pop!_OS.
 
 <p align="center">
 <a href="https://github.com/vinberg88/">
-<img width="1000" height="300" alt="wsl" src="https://github.com/user-attachments/assets/4eb3ef92-b9f0-4dd7-915c-6055f6e23641" />
+<img width="850" height="600" alt="wsl" src="https://github.com/user-attachments/assets/4eb3ef92-b9f0-4dd7-915c-6055f6e23641" />
 </p>
 
 Explore startup scripts, custom images, and setup guides for running graphical Linux desktops—like KDE Plasma, GNOME, and Xfce—inside Windows
