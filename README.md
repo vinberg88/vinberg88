@@ -3,7 +3,7 @@
 
 ### Tech Consultant • Software Engineering • AI Delivery • DevOps • WSL • Node.JS • Java • Android apps for GOOGLE PLAY • Build Windows apps for Windows Store and alot more!
 
-# ABOUT ME - DebOPS from Sweden - Love to build stuff for Windwos, Android and Web pages =)
+Short ABOUT ME - DebOPS from Sweden - Love to build stuff for Windwos, Android and Web pages =)
 
 This script for UBUNTU 24.04 will make any desktop to start for WSL [Start scirpt for ubuntu 24.04](https://github.com/vinberg88/ubuntu24.04-wsl2-systemd-script)
 
