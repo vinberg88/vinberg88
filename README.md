@@ -17,9 +17,9 @@ This script for DEBIAN 13/14 will make any desktop to start for WSL [Start scirp
 
 OLD PAGE FOR WSL - https://github.com/vinberg88/opensuse
 
-...
+---
 
-About thia page from GITHUB for WSL dektop.
+About thia page from GITHUB for WSL dektop. Build desltops for Linux =)
 
 A GitHub hub dedicated to Windows Subsystem for Linux (WSL) and running full Linux desktop environments on Windows 11. 
 Maintained by Mattias Vinberg, it features startup scripts, custom images, and guides for running KDE, GNOME, Xfce, and
