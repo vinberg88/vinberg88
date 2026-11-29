@@ -2,7 +2,7 @@
 
 <p align="center">
 <a href="https://vinberg88.github.io">
-<img width="300" height="500" alt="1500x500" src="https://github.com/user-attachments/assets/57a6cdd6-5ec3-481e-8b0b-f9dd4cfc8dca" />
+<img width="800" height="500" alt="1500x500" src="https://github.com/user-attachments/assets/57a6cdd6-5ec3-481e-8b0b-f9dd4cfc8dca" />
 </p>
 
 ...
