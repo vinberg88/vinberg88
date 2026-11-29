@@ -12,6 +12,14 @@ OLD PAGE FOR WSL - https://github.com/vinberg88/opensuse
 
 ...
 
+About thia page from GITHUB for WSL dektop.
+
+A GitHub hub dedicated to Windows Subsystem for Linux (WSL) and running full Linux desktop environments on Windows 11. 
+Maintained by Mattias Vinberg, it features startup scripts, custom images, and guides for running KDE, GNOME, Xfce, and
+Budgie across distros like Ubuntu, Debian, openSUSE, and Pop!_OS.
+
+
+<img width="850" height="650" alt="wsl" src="https://github.com/user-attachments/assets/4eb3ef92-b9f0-4dd7-915c-6055f6e23641" />
 
 
 ...
