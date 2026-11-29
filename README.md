@@ -176,6 +176,11 @@ I’m a Sweden-based tech consultant working at the intersection of software eng
 
 I work on Github Projects, Googel Play and Microsoft store APPS and other stuff =)
 
+vinberg88 on GitHub is a hub dedicated to Windows Subsystem for Linux (WSL) and running full Linux desktop environments on Windows 11.
+Maintained by Sweden-based tech consultant Mattias Vinberg, the profile offers startup scripts, custom images, and step-by-step guides
+for installing and running popular desktop environments—such as KDE Plasma, GNOME, Xfce, and Budgie—across a wide range of Linux distributions
+including Ubuntu, Debian, openSUSE, Fedora, Pop!_OS, and NixOS.
+
 
 I thrive in roles where I can combine:
 - hands-on engineering
