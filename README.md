@@ -1,5 +1,10 @@
 # Mattias Vinberg - CODE ARE LIFE - 2026 - Stockholm
 
+<p align="center">
+<a href="https://vinberg88.github.io">
+<img width="1500" height="500" alt="1500x500" src="https://github.com/user-attachments/assets/57a6cdd6-5ec3-481e-8b0b-f9dd4cfc8dca" />
+</p>
+
 ### Tech Consultant • Software Engineering • AI Delivery • DevOps • WSL • Node.JS • Java • Android apps for GOOGLE PLAY • Build Windows apps for Windows Store and alot more!
 
 Short ABOUT ME - DebOPS from Sweden - Love to build stuff for Windwos, Android and Web pages =)
@@ -18,8 +23,10 @@ A GitHub hub dedicated to Windows Subsystem for Linux (WSL) and running full Lin
 Maintained by Mattias Vinberg, it features startup scripts, custom images, and guides for running KDE, GNOME, Xfce, and
 Budgie across distros like Ubuntu, Debian, openSUSE, and Pop!_OS.
 
-
-<img width="850" height="300" alt="wsl" src="https://github.com/user-attachments/assets/4eb3ef92-b9f0-4dd7-915c-6055f6e23641" />
+<p align="center">
+<a href="https://vinberg88.github.io">
+<img width="1000" height="300" alt="wsl" src="https://github.com/user-attachments/assets/4eb3ef92-b9f0-4dd7-915c-6055f6e23641" />
+</p>
 
 Explore startup scripts, custom images, and setup guides for running graphical Linux desktops—like KDE Plasma, GNOME, and Xfce—inside Windows
 Subsystem for Linux (WSL). Maintained by Mattias Vinberg, the repositories cover a wide range of distributions including Ubuntu, Debian, openSUSE, Fedora, and NixOS.
