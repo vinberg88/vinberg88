@@ -1,4 +1,3 @@
-
 # Mattias Vinberg - CODE ARE LIFE - 2026 - Stockholm
 
 ### Tech Consultant • Software Engineering • AI Delivery • DevOps • WSL • Node.JS • Java • Android apps for GOOGLE PLAY • Build Windows apps for Windows Store and alot more!
@@ -10,6 +9,12 @@ This script for UBUNTU 24.04 will make any desktop to start for WSL [Start scirp
 This script for DEBIAN 13/14 will make any desktop to start for WSL [Start scirpt for DEBIAN](https://github.com/vinberg88/debian-start-script)
 
 OLD PAGE FOR WSL - https://github.com/vinberg88/opensuse
+
+...
+
+
+
+...
 
 <p align="center">
 <a href="https://github.com/vinberg88/opensuse">
