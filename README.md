@@ -19,7 +19,10 @@ Maintained by Mattias Vinberg, it features startup scripts, custom images, and g
 Budgie across distros like Ubuntu, Debian, openSUSE, and Pop!_OS.
 
 
-<img width="850" height="650" alt="wsl" src="https://github.com/user-attachments/assets/4eb3ef92-b9f0-4dd7-915c-6055f6e23641" />
+<img width="850" height="300" alt="wsl" src="https://github.com/user-attachments/assets/4eb3ef92-b9f0-4dd7-915c-6055f6e23641" />
+
+Explore startup scripts, custom images, and setup guides for running graphical Linux desktops—like KDE Plasma, GNOME, and Xfce—inside Windows
+Subsystem for Linux (WSL). Maintained by Mattias Vinberg, the repositories cover a wide range of distributions including Ubuntu, Debian, openSUSE, Fedora, and NixOS.
 
 
 ...
