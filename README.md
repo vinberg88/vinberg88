@@ -88,7 +88,7 @@ NEWS FOR WSL - Will build so all WSL Linux distros have there own GitHUB. This w
 
 <p align="center">
 <a href="https://github.com/vinberg88/suse">
-<img width="480" height="160" alt="Opensuse" src="https://www.xhamster.nu/opensuse.png" />
+<img width="480" height="160" alt="949" src="https://github.com/user-attachments/assets/6c293557-c87f-43ed-8a57-9c8ec606b379" />
 </p>
 
 <p align="center">
