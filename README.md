@@ -113,7 +113,7 @@ NEWS FOR WSL - Will build so all WSL Linux distros have there own GitHUB. This w
 
 <p align="center">
 <a href="https://github.com/vinberg88/redhat">
-<img width="480" height="160" alt="debian14" src="https://www.xhamster.nu/redhat.png" />
+<img width="400" height="160" alt="ed" src="https://github.com/user-attachments/assets/57808832-c4ea-4b6b-8f80-4baa8f084441" />
 </p>
 
 <p align="center">
