@@ -93,7 +93,7 @@ NEWS FOR WSL - Will build so all WSL Linux distros have there own GitHUB. This w
 
 <p align="center">
 <a href="https://github.com/vinberg88/almalinux">
-<img width="480" height="160" alt="parrot" src="https://www.xhamster.nu/almalinux.png" />
+<img width="480" height="160" alt="Almalinux" src="https://www.xhamster.nu/almalinux.png" />
 </p>
 
 <p align="center">
@@ -118,7 +118,7 @@ NEWS FOR WSL - Will build so all WSL Linux distros have there own GitHUB. This w
 
 <p align="center">
 <a href="https://github.com/vinberg88/cachyos">
-<img width="480" height="160" alt="debian14" src="https://www.xhamster.nu/caxhyOS.png" />
+<img width="480" height="160" alt="44" src="https://github.com/user-attachments/assets/d518f934-f8d8-4afa-8803-5254367a4d10" />
 </p>
 
 <p align="center">
