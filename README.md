@@ -98,7 +98,7 @@ NEWS FOR WSL - Will build so all WSL Linux distros have there own GitHUB. This w
 
 <p align="center">
 <a href="https://github.com/vinberg88/ParrotOS">
-<img width="480" height="160" alt="parrot" src="https://www.xhamster.nu/parrot.png" />
+<img width="480" height="160" alt="29" src="https://github.com/user-attachments/assets/d1d41766-1759-48f5-9c9b-c395e2af2fca" />
 </p>
 
 <p align="center">
