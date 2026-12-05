@@ -48,7 +48,7 @@ NEWS FOR WSL - Will build so all WSL Linux distros have there own GitHUB. This w
 
 <p align="center">
 <a href="https://github.com/vinberg88/fedora">
-<img width="489" height="160" alt="730" src="https://github.com/user-attachments/assets/9ba9598b-c05b-4f55-8fbd-f0533670700e" />
+<img width="480" height="160" alt="730" src="https://github.com/user-attachments/assets/9ba9598b-c05b-4f55-8fbd-f0533670700e" />
 </p>
 
 <p align="center">
