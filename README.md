@@ -93,7 +93,7 @@ NEWS FOR WSL - Will build so all WSL Linux distros have there own GitHUB. This w
 
 <p align="center">
 <a href="https://github.com/vinberg88/almalinux">
-<img width="480" height="160" alt="Almalinux" src="https://www.xhamster.nu/almalinux.png" />
+<img width="480" height="260" alt="250" src="https://github.com/user-attachments/assets/ae6553a3-5f27-452f-b016-b787923b330c" />
 </p>
 
 <p align="center">
