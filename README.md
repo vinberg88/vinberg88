@@ -103,7 +103,7 @@ NEWS FOR WSL - Will build so all WSL Linux distros have there own GitHUB. This w
 
 <p align="center">
 <a href="https://github.com/vinberg88/manjaro">
-<img width="480" height="160" alt="fedora" src="https://www.xhamster.nu/manjaro.png" />
+<img width="480" height="160" alt="manjaro" src="https://github.com/user-attachments/assets/58d47c1c-4fb0-4b20-90e4-98945c16d1c0" />
 </p>
 
 <p align="center">
