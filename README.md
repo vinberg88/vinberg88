@@ -93,12 +93,12 @@ NEWS FOR WSL - Will build so all WSL Linux distros have there own GitHUB. This w
 
 <p align="center">
 <a href="https://github.com/vinberg88/almalinux">
-<img width="480" height="156" alt="parrot" src="https://www.xhamster.nu/almalinux.png" />
+<img width="480" height="160" alt="parrot" src="https://www.xhamster.nu/almalinux.png" />
 </p>
 
 <p align="center">
 <a href="https://github.com/vinberg88/ParrotOS">
-<img width="480" height="156" alt="parrot" src="https://www.xhamster.nu/parrot.png" />
+<img width="480" height="160" alt="parrot" src="https://www.xhamster.nu/parrot.png" />
 </p>
 
 <p align="center">
