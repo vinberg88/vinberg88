@@ -52,6 +52,11 @@ NEWS FOR WSL - Will build so all WSL Linux distros have there own GitHUB. This w
 </p>
 
 <p align="center">
+<a href="https://github.com/vinberg88/oracle">
+<img width="480" height="160" alt="ORACEL" src="https://github.com/user-attachments/assets/08adee41-9615-4d3f-8fe1-f080946deccf" />
+</p>
+
+<p align="center">
 <a href="https://github.com/vinberg88/RebornOS">
 <img width="480" height="160" alt="REBORN" src="https://github.com/user-attachments/assets/05fcb6c2-807e-485a-b5ff-4c708b5c7faa" />
 </p>
